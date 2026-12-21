@@ -67,8 +67,8 @@ gangjapsa-site/
 
 ## 배포
 
-- 저장소: `BottleCastle/gangjapsa` (public)
-- GitHub Pages: `main` 브랜치 루트(`/`) → https://bottlecastle.github.io/gangjapsa/
+- 저장소: `BottleCastle/kangjapsa-` (public)
+- GitHub Pages: `main` 브랜치 루트(`/`) → https://bottlecastle.github.io/kangjapsa-/
 
 ### 초기 배포 (저장소를 만든 뒤 한 번)
 
@@ -77,9 +77,9 @@ cd gangjapsa-site
 git init -b main
 git add .
 git commit -m "강잡사 꿀팁 사이트 첫 배포"
-git remote add origin https://github.com/BottleCastle/gangjapsa.git
+git remote add origin https://github.com/BottleCastle/kangjapsa-.git
 git push -u origin main
-gh api -X POST repos/BottleCastle/gangjapsa/pages -f "source[branch]=main" -f "source[path]=/"
+gh api -X POST repos/BottleCastle/kangjapsa-/pages -f "source[branch]=main" -f "source[path]=/"
 ```
 
 ### 매일 업데이트
