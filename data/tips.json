@@ -3,7 +3,7 @@
     "title": "강잡사",
     "subtitle": "1분 생활·AI 꿀팁 모음",
     "tagline": "매일 아침 하나씩, 바로 써먹는 생활·IT·AI 꿀팁.",
-    "disclosure": "이 게시물은 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+    "disclosure": "이 게시물은 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "updated_at": "2026-12-22",
   "categories": ["전체", "스마트폰·보안", "AI·부업", "추천템"],
@@ -155,6 +155,72 @@
       "note": "12/21 기준가(쿠폰 최대할인가 31,800원) · 무료배송 · 가격 변동 가능",
       "url": "https://naver.me/59l3Mtta",
       "cta_label": "네이버에서 현재가 확인"
+    },
+    {
+      "id": "techskin-golf-gloves",
+      "category": "추천템",
+      "icon": "🧤",
+      "title": "테크스킨 방한 겨울 골프장갑 양손 세트",
+      "description": "남녀공용 엑스트라 웜 라이트 방한 골프장갑, 추운 겨울 라운딩 필수품.",
+      "price": "14,700원",
+      "date": "2026-12-16",
+      "note": "12/16 기준가 · 상품평 255개 · 가격 변동 가능",
+      "url": "https://link.coupang.com/a/jwXJwiNMFE"
+    },
+    {
+      "id": "glamguard-neckwarmer",
+      "category": "추천템",
+      "icon": "🧣",
+      "title": "[1+1] 글램가드 겨울 방한 넥워머 2P",
+      "description": "목토시 기모 워머 2개 세트. 겨울철 목·얼굴 바람 막기 좋아요.",
+      "price": "7,900원",
+      "date": "2026-12-16",
+      "note": "12/16 기준가 · 상품평 2,021개 · 가격 변동 가능",
+      "url": "https://link.coupang.com/a/jwXKvaR8w0"
+    },
+    {
+      "id": "thousta-hand-warmer",
+      "category": "추천템",
+      "icon": "🔥",
+      "title": "THOUSTA 충전식 전기 핫팩 보조배터리 10000mAh",
+      "description": "손난로이자 보조배터리 2in1. 야외·골프장에서 오래 따뜻하게.",
+      "price": "19,420원",
+      "date": "2026-12-16",
+      "note": "12/16 와우할인가 · 상품평 335개 · 가격 변동 가능",
+      "url": "https://link.coupang.com/a/jwXLF54m2n"
+    },
+    {
+      "id": "haruon-hotpack",
+      "category": "추천템",
+      "icon": "♨️",
+      "title": "하루온 붙이는 핫팩 30개입",
+      "description": "50g 붙이는 핫팩 30개입. 주머니·허리·배에 붙여 쓰기 편해요.",
+      "price": "9,100원",
+      "date": "2026-12-16",
+      "note": "12/16 기준가 · 가격 변동 가능",
+      "url": "https://link.coupang.com/a/jvWRhgHb41"
+    },
+    {
+      "id": "clean-nara-tissue",
+      "category": "추천템",
+      "icon": "🧻",
+      "title": "깨끗한나라 순수 프리미엄 화장지 30롤",
+      "description": "더 퍼스트 3겹 화장지 30롤. 집에서 매달 떨어지는 생활용품.",
+      "price": "16,920원",
+      "date": "2026-12-16",
+      "note": "12/16 기준가 · 가격 변동 가능",
+      "url": "https://link.coupang.com/a/jvWOHINxW8"
+    },
+    {
+      "id": "coca-cola-190ml",
+      "category": "추천템",
+      "icon": "🥤",
+      "title": "코카콜라 오리지널 190ml 30개",
+      "description": "작은 병 코카콜라 30개 묶음. 냉장고에 쟁여 두기 좋아요.",
+      "price": "13,480원",
+      "date": "2026-12-16",
+      "note": "12/16 기준가 · 가격 변동 가능",
+      "url": "https://link.coupang.com/a/jvWMHNFquq"
     }
   ]
 }
