@@ -38,7 +38,7 @@ body {
   overflow-wrap: anywhere;
 }
 
-/* 쿠팡 파트너스 고지 — 최상단 고정 폭 전체, 접히지 않음 */
+/* 대가성 고지(네이버 쇼핑 커넥트) — 최상단 고정 폭 전체, 접히지 않음 */
 .disclosure {
   background: var(--charcoal);
   color: var(--gold-soft);

@@ -117,7 +117,7 @@
     var note = p.note || "기준가 · 가격 변동 가능";
     var ctaLabel = p.cta_label || "";
     if (!ctaLabel && p.url) {
-      ctaLabel = (/naver\.me|naver\.com/i.test(p.url)) ? "네이버에서 현재가 확인" : "쿠팡에서 현재가 확인";
+      ctaLabel = "네이버에서 현재가 확인";
     }
     var cta = p.url
       ? '<a class="cta" href="' + escapeHtml(p.url) + '" target="_blank" rel="sponsored nofollow noopener noreferrer">' + escapeHtml(ctaLabel) + ' <span aria-hidden="true">→</span></a>'
