@@ -10,6 +10,8 @@ gangjapsa-site/
 ├── index.html        # 화면 뼈대 (상단 대가성 고지 포함)
 ├── style.css         # 모바일·PC 반응형 카드 디자인
 ├── app.js            # data/tips.json을 읽어 카드와 필터를 그리는 스크립트
+├── scripts/
+│   └── build_static.py  # tips.json을 index.html 정적 카드 영역에 그대로 렌더
 ├── favicon.svg       # 사이트 아이콘
 ├── data/
 │   └── tips.json     # ★ 꿀팁·추천템 데이터 (매일 여기만 수정)
@@ -20,7 +22,8 @@ gangjapsa-site/
 ## 매일 꿀팁 1건 추가하는 법 (자동 업데이트)
 
 `data/tips.json`의 `tips` 배열 맨 끝에 아래 모양의 객체 하나를 추가하고 `updated_at`을 오늘 날짜로
-바꾼 뒤 `git push` 하면 됩니다. (사이트는 매번 새로 열 때 `tips.json`을 캐시 없이 받아옵니다.)
+바꾼 뒤 `python3 scripts/build_static.py`를 실행해 `index.html`의 정적 카드 영역을 갱신하고,
+`data/tips.json`과 `index.html`을 함께 `git push` 하면 됩니다. (사이트는 매번 새로 열 때 `tips.json`을 캐시 없이 받아옵니다. `index.html`의 `STATIC_CARDS` 영역 덕분에 JavaScript를 실행하지 않는 검색·광고 크롤러도 꿀팁 제목·날짜·요약 3줄과 추천템 링크·대가성 고지를 그대로 읽을 수 있습니다.)
 
 ```json
 {
@@ -89,7 +92,8 @@ gh api -X POST repos/BottleCastle/kangjapsa-/pages -f "source[branch]=main" -f "
 ### 매일 업데이트
 
 ```bash
-git add data/tips.json && git commit -m "오늘의 꿀팁 추가" && git push
+python3 scripts/build_static.py
+git add data/tips.json index.html && git commit -m "오늘의 꿀팁 추가" && git push
 ```
 
 푸시 후 1~2분 안에 GitHub Pages가 자동으로 다시 배포합니다.
